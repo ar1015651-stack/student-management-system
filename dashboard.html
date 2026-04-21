@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📊 Student Management System</h1>
+
+    <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    <button onclick="goCompare()">📊 Compare Students</button>
+
+    <div class="dashboard">
+        <div>Total: <span id="total"></span></div>
+        <div>Average: <span id="avg"></span></div>
+        <div>Topper: <span id="topper"></span></div>
+    </div>
+
+    <div id="adminControls">
+        <h2>Add Student</h2>
+        <input type="number" id="id" placeholder="ID">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="marks" placeholder="Marks">
+        <input type="number" id="attendance" placeholder="Attendance (%)">
+        <button onclick="addStudent()">Add / Update</button>
+    </div>
+
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchStudent()">
+
+    <select onchange="sortStudents(this.value)">
+        <option value="">Sort By</option>
+        <option value="name">Name</option>
+        <option value="marks">Marks</option>
+    </select>
+
+    <table id="table"></table>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+function goCompare() {
+    window.location.href = "compare.html";
+}
+</script>
+
+</body>
+</html>

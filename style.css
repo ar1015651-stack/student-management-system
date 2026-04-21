@@ -1,0 +1,72 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    transition: 0.3s;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.dashboard {
+    display: flex;
+    justify-content: space-around;
+    margin: 10px 0;
+}
+
+.dashboard div {
+    padding: 10px;
+    background: lightgray;
+    border-radius: 8px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+button {
+    background: blue;
+    color: white;
+    border: none;
+}
+
+table {
+    width: 100%;
+    margin-top: 10px;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.dark {
+    background: #121212;
+    color: white;
+}
+
+.dark .container {
+    background: #1e1e1e;
+}
+
+@media(max-width:768px) {
+    .container {
+        width: 90%;
+    }
+
+    .dashboard {
+        flex-direction: column;
+    }
+}
